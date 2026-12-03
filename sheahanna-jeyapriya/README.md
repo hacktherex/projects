@@ -2,6 +2,6 @@
 
 **Project:** Bob the Builder's handy tool
 
-**Photos, videos and files:** [https://drive.google.com/drive/folders/1GFA3Q2-W8rohsZaVLhzM4SLHX_fkI7uz?usp=sharing](https://drive.google.com/drive/folders/1GFA3Q2-W8rohsZaVLhzM4SLHX_fkI7uz?usp=sharing)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/sheahanna-jeyapriya](https://github.com/hacktherex/projects/tree/main/sheahanna-jeyapriya)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).

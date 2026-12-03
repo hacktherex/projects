@@ -2,6 +2,6 @@
 
 **Project:** Bobs SOS
 
-**Photos, videos and files:** [https://drive.google.com/drive/folders/1XQCuhjQX8PvPS1TTYsrpaAbyt7usHmRx?usp=sharing](https://drive.google.com/drive/folders/1XQCuhjQX8PvPS1TTYsrpaAbyt7usHmRx?usp=sharing)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/pks](https://github.com/hacktherex/projects/tree/main/pks)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).

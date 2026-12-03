@@ -2,6 +2,6 @@
 
 **Project:** Bob sos crank
 
-**Photos, videos and files:** [https://drive.google.com/drive/folders/1qj8ckXk1shP5gO_S0-D51hTxt2CdpPRz](https://drive.google.com/drive/folders/1qj8ckXk1shP5gO_S0-D51hTxt2CdpPRz)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/bob-sos-crank](https://github.com/hacktherex/projects/tree/main/bob-sos-crank)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).

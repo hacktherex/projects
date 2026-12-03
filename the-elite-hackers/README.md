@@ -2,6 +2,6 @@
 
 **Project:** Survivor Bob Game
 
-**Photos, videos and files:** [https://drive.google.com/file/d/1FciR_bCyPr4QiS7_lAobUbgWDtUewSYl/view?usp=drivesdk](https://drive.google.com/file/d/1FciR_bCyPr4QiS7_lAobUbgWDtUewSYl/view?usp=drivesdk)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/the-elite-hackers](https://github.com/hacktherex/projects/tree/main/the-elite-hackers)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).

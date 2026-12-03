@@ -2,6 +2,6 @@
 
 **Project:** Bobs rescue
 
-**Photos, videos and files:** [https://docs.google.com/document/d/14ZHwBXXTu3NpVdKVSpmUjEE-YOhdWkvxmzzsbViRV5Y/edit?usp=drivesdk](https://docs.google.com/document/d/14ZHwBXXTu3NpVdKVSpmUjEE-YOhdWkvxmzzsbViRV5Y/edit?usp=drivesdk)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/angel-and-urwa](https://github.com/hacktherex/projects/tree/main/angel-and-urwa)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).

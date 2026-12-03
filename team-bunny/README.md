@@ -2,6 +2,6 @@
 
 **Project:** TBD
 
-**Photos, videos and files:** [https://drive.google.com/drive/u/0/mobile/folders/15630tYXBvae1Bqi-eaUn8FLgAqxMH9Hb?usp=sheets_web&sort=13&direction=a](https://drive.google.com/drive/u/0/mobile/folders/15630tYXBvae1Bqi-eaUn8FLgAqxMH9Hb?usp=sheets_web&sort=13&direction=a)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/team-bunny](https://github.com/hacktherex/projects/tree/main/team-bunny)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).

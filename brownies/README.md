@@ -2,6 +2,6 @@
 
 **Project:** Bob's SOS raft
 
-**Photos, videos and files:** [https://drive.google.com/drive/folders/1YAP9HYDKbvovBg8yDnb2Qec4OGx6OZJm?usp=drive_link](https://drive.google.com/drive/folders/1YAP9HYDKbvovBg8yDnb2Qec4OGx6OZJm?usp=drive_link)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/brownies](https://github.com/hacktherex/projects/tree/main/brownies)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).

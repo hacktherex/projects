@@ -2,6 +2,6 @@
 
 **Project:** Who's bob
 
-**Photos, videos and files:** [https://docs.google.com/document/d/1bCaKCFJDfy9b6P5XADTUI07NocIlljwdwddznUnAj-8/edit?usp=sharing](https://docs.google.com/document/d/1bCaKCFJDfy9b6P5XADTUI07NocIlljwdwddznUnAj-8/edit?usp=sharing)
+**Photos, videos and files:** [https://github.com/hacktherex/projects/tree/main/maybe-sriman](https://github.com/hacktherex/projects/tree/main/maybe-sriman)
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).
