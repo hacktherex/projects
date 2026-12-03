@@ -2,6 +2,6 @@
 
 **Project:** Bobs rescue
 
-**Photos, videos and files:** coming soon
+**Photos, videos and files:** [)]())
 
 Built at [Hack the Rex 2026](https://www.hacktherex.com).
